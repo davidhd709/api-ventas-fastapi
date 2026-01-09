@@ -1,0 +1,22 @@
+[
+    {
+        "nombre": "Aceite",
+        "precio": 10000.0,
+        "cantidad": 10
+    },
+    {
+        "nombre": "Platano",
+        "precio": 1000.0,
+        "cantidad": 10
+    },
+    {
+        "nombre": "Platano",
+        "precio": 1000.0,
+        "cantidad": 10
+    },
+    {
+        "nombre": "Platano",
+        "precio": 1000.0,
+        "cantidad": 10
+    }
+]
